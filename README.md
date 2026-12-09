@@ -8,8 +8,8 @@ Implementa el diseño del Aprendizaje Autónomo 1 (casos de uso, diagrama de flu
 
 ## Cómo ejecutar
 ```bash
-git clone https://github.com/[TU_USUARIO]/piedra-papel-tijera.git
-cd piedra-papel-tijera
+git clone https://github.com/Mateoilv/piedra-papel-tijera-UIDE.git
+cd piedra-papel-tijera-UIDE
 python main.py
 ```
 Requisitos: Python 3.10 o superior (no usa librerías externas).
@@ -21,7 +21,7 @@ python -m unittest discover -v
 
 ## Estructura (arquitectura en capas / MVC)
 ```
-piedra-papel-tijera/
+piedra-papel-tijera-UIDE/
 ├── main.py                # punto de entrada
 ├── src/
 │   ├── modelo.py          # MODELO: Jugada, Reglas, JugadorCPU, Marcador, Partida
